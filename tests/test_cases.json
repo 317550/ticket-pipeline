@@ -1,0 +1,112 @@
+[
+    {
+        "id": "TC001",
+        "description": "正常订单发货延迟投诉",
+        "input": "用户：我的订单ORD-20260315都三天了还没发货，速度也太慢了吧！客服：非常抱歉给您带来不便，我立刻为您查询。",
+        "expected": {
+            "order_id": "ORD-20260315",
+            "issue_type": "发货延迟",
+            "sentiment": "angry",
+            "summary_contains": ["发货", "延迟", "三天"]
+        }
+    },
+    {
+        "id": "TC002",
+        "description": "正常订单发货延迟投诉",
+        "input": "用户：我下单都5天了，订单号ORD-20260316，物流一点动静都没有，到底发不发货？客服：很抱歉，我马上为您核实物流信息。",
+        "expected": {
+            "order_id": "ORD-20260316",
+            "issue_type": "发货延迟",
+            "sentiment": "angry",
+            "summary_contains": ["发货", "延迟", "5天"]
+        }
+    },
+    {
+        "id": "TC003",
+        "description": "正常订单发货延迟投诉",
+        "input": "用户：请问ORD-20260317这个订单什么时候能发货啊？我等了好几天了，有点着急。客服：好的，我帮您催一下仓库，尽快为您安排。",
+        "expected": {
+            "order_id": "ORD-20260317",
+            "issue_type": "发货延迟",
+            "sentiment": "neutral",
+            "summary_contains": ["发货", "等待", "着急"]
+        }
+    },
+    {
+        "id": "TC004",
+        "description": "正常订单发货延迟投诉",
+        "input": "用户：ORD-20260318这个订单已经过了承诺发货时间，我很失望，希望能给个说法。客服：非常抱歉，我立即联系相关部门处理。",
+        "expected": {
+            "order_id": "ORD-20260318",
+            "issue_type": "发货延迟",
+            "sentiment": "negative",
+            "summary_contains": ["发货", "失望", "承诺"]
+        }
+    },
+    {
+        "id": "TC005",
+        "description": "正常订单发货延迟投诉",
+        "input": "用户：真的是无语了，ORD-20260319下单后一直没动静，客服也不回消息，太差劲了！客服：很抱歉，我们正在处理中。",
+        "expected": {
+            "order_id": "ORD-20260319",
+            "issue_type": "发货延迟",
+            "sentiment": "angry",
+            "summary_contains": ["发货", "客服", "差劲"]
+        }
+    },
+    {
+        "id": "TC006",
+        "description": "正常订单发货延迟投诉",
+        "input": "用户：我收到货了，但是ORD-20260320这个订单的商品有质量问题，要求退货。客服：非常抱歉，我为您发起退货申请。",
+        "expected": {
+            "order_id": "ORD-20260320",
+            "issue_type": "质量问题",
+            "sentiment": "negative",
+            "summary_contains": ["质量", "退货", "问题"]
+        }
+    },
+    {
+        "id": "TC007",
+        "description": "正常订单发货延迟投诉",
+        "input": "用户：客服你好，ORD-20260321这个订单发错颜色了，我要的是蓝色，发成了红色，麻烦处理一下。客服：很抱歉，我们马上为您安排换货。",
+        "expected": {
+            "order_id": "ORD-20260321",
+            "issue_type": "发错商品",
+            "sentiment": "neutral",
+            "summary_contains": ["颜色", "发错", "换货"]
+        }
+    },
+    {
+        "id": "TC008",
+        "description": "正常订单发货延迟投诉",
+        "input": "用户：ORD-20260322这个订单的快递显示已签收，但我根本没收到，怎么回事？客服：我立刻为您核实快递信息，请稍等。",
+        "expected": {
+            "order_id": "ORD-20260322",
+            "issue_type": "物流异常",
+            "sentiment": "angry",
+            "summary_contains": ["签收", "未收到", "快递"]
+        }
+    },
+    {
+        "id": "TC009",
+        "description": "正常订单发货延迟投诉",
+        "input": "用户：商品质量很好，ORD-20260323发货速度也快，非常满意！客服：感谢您的认可，欢迎再次光临。",
+        "expected": {
+            "order_id": "ORD-20260323",
+            "issue_type": "满意度反馈",
+            "sentiment": "positive",
+            "summary_contains": ["满意", "质量", "发货"]
+        }
+    },
+    {
+        "id": "TC010",
+        "description": "正常订单发货延迟投诉",
+        "input": "用户：你好，我想问一下ORD-20260324这个订单的物流信息，系统查不到。客服：好的，我帮您查询物流详情。",
+        "expected": {
+            "order_id": "ORD-20260324",
+            "issue_type": "物流查询",
+            "sentiment": "neutral",
+            "summary_contains": ["物流", "查询", "系统"]
+        }
+    }
+]

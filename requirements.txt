@@ -1,0 +1,22 @@
+# Core dependencies for ticket-pipeline project
+
+# Web framework for UI
+gradio>=6.0.0
+
+# LLM client and structured output
+openai>=2.0.0
+
+# Data validation
+pydantic>=2.0.0
+
+# Workflow orchestration
+langgraph>=1.0.0
+
+# External search API
+tavily>=1.0.0
+
+# Environment variable management
+python-dotenv>=1.0.0
+
+# Type hints (Python 3.9+ may not need this, but safe to include)
+typing-extensions>=4.0.0
